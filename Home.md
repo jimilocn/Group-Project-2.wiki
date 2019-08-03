@@ -6,10 +6,8 @@ Meeting Hub
 
 ## MVP
 * Dashboard - Zapier top 5 (translation, Calendar, Meeting tool, Slack, 
-* 
-
-
-
+* Translation, Calendar, meeting tool will all have expandable tabs
+* Chat is always on the left of the window
 
 ## Features
 * Translation API - TBD
