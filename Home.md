@@ -1,17 +1,17 @@
-Final Idea
+# Final Idea
 
 
 Meeting Hub
 
 
-# MVP
+## MVP
 * Dashboard - Zapier top 5 (translation, Calendar, Meeting tool, Slack, 
 * 
 
 
 
 
-# Features
+## Features
 * Translation API - TBD
 * Voice to text - TBD
 * To do list 
