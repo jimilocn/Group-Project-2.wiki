@@ -7,7 +7,7 @@ Meeting Hub
 ## MVP
 ## Components
 
-###Calendar - Yellow Ranger
+### Calendar - Yellow Ranger
 * view events
      view who is in the event
 * add events
@@ -15,7 +15,7 @@ Meeting Hub
 * reminders???
 
 
-###Chat - Native chat - Red and Blue Ranger
+### Chat - Native chat - Red and Blue Ranger
 * view chat history
 * add to chat - NO
 * different rooms - Yes drop-down
@@ -23,7 +23,7 @@ Meeting Hub
 * display author of the message and created at
 
 
-###Task - Pink Ranger
+### Task - Pink Ranger
 * view tasks
 * add task
 * mark task complete
@@ -31,21 +31,21 @@ Meeting Hub
 * edit task
 
 
-###Translation - Black Ranger
+### Translation - Black Ranger
 * translate text option to specific languages
 * copy or push to another section/field
 
 
-###Currency converter - Yellow Ranger
+### Currency converter - Yellow Ranger
 * change $ to ___
 * change ___ to $
 
 
-##Version 2
+## Version 2
 
-###Login
+### Login
 * authentication
-###Connection Links
+### Connection Links
 * Link to user's LinkedIn
 * Link to user's Google Drive
 * Link to user's email
