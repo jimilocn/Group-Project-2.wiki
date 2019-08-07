@@ -13,28 +13,39 @@ Meeting Hub
 * add events
     add others to the event
 * reminders???
+
+
 ###Chat - Native chat - Red and Blue Ranger
 * view chat history
 * add to chat - NO
 * different rooms - Yes drop-down
 * see who is in the chat - NO
 * display author of the message and created at
+
+
 ###Task - Pink Ranger
 * view tasks
 * add task
 * mark task complete
 * delete tasks
 * edit task
+
+
 ###Translation - Black Ranger
 * translate text option to specific languages
 * copy or push to another section/field
+
+
 ###Currency converter - Yellow Ranger
 * change $ to ___
 * change ___ to $
-Version 2
+
+
+##Version 2
+
 ###Login
 * authentication
-Connection Links
+###Connection Links
 * Link to user's LinkedIn
 * Link to user's Google Drive
 * Link to user's email
